@@ -1,0 +1,6 @@
+ python src/feature_extraction.pys
+ python src/train_model.py
+ python src/predict.py
+How to run the API (python run/app.py)
+How to test with /predict
+How to train (if needed)
